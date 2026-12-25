@@ -1,0 +1,52 @@
+{
+  "default": "nitrofurantoin",
+  "compounds": [
+    {
+      "id": "nitrofurantoin",
+      "query": "nitrofurantoin",
+      "display_name": "Nitrofurantoin",
+      "eyebrow": "Approved, and flagged",
+      "blurb": "A familiar antibiotic for bladder infections. Two alerts light up: a nitro group, which is part of how the drug works, and a hydantoin ring.",
+      "source_label": "FDA-approved antibiotic \u00b7 DrugCentral ID 1949",
+      "source_url": "https://drugcentral.org/drugcard/1949"
+    },
+    {
+      "id": "caffeine",
+      "query": "caffeine",
+      "display_name": "Caffeine",
+      "eyebrow": "No alerts",
+      "blurb": "The molecule in your coffee passes this 23-pattern teaching set. That does not prove it is harmless.",
+      "source_label": "FDA-approved ingredient \u00b7 DrugCentral ID 463",
+      "source_url": "https://drugcentral.org/drugcard/463"
+    },
+    {
+      "id": "curcumin",
+      "query": "curcumin",
+      "display_name": "Curcumin",
+      "smiles": "COC1=C(C=CC(=C1)/C=C/C(=O)CC(=O)/C=C/C2=CC(=C(C=C2)O)OC)O",
+      "eyebrow": "Famous false lead",
+      "blurb": "The turmeric supplement that fills papers and supplement shelves, but is not an FDA-approved drug. Two alerts light up.",
+      "source_label": "Dietary supplement, not an FDA-approved drug \u00b7 PubChem CID 969516",
+      "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/969516",
+      "cid": 969516
+    },
+    {
+      "id": "warfarin",
+      "query": "warfarin",
+      "display_name": "Warfarin",
+      "eyebrow": "Lifesaver with a flag",
+      "blurb": "A blood thinner that prevents strokes in people with atrial fibrillation or mechanical heart valves. Its coumarin ring is flagged.",
+      "source_label": "FDA-approved anticoagulant \u00b7 DrugCentral ID 2847",
+      "source_url": "https://drugcentral.org/drugcard/2847"
+    },
+    {
+      "id": "doxorubicin",
+      "query": "doxorubicin",
+      "display_name": "Doxorubicin",
+      "eyebrow": "Flagged blockbuster",
+      "blurb": "A cornerstone chemotherapy drug. Its quinone can redox cycle, which is one proposed route to heart toxicity.",
+      "source_label": "FDA-approved chemotherapy \u00b7 DrugCentral ID 960",
+      "source_url": "https://drugcentral.org/drugcard/960"
+    }
+  ]
+}

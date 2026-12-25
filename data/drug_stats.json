@@ -1,0 +1,655 @@
+{
+  "generated": "2026-12-25",
+  "snapshot": {
+    "name": "DrugCentral FDA-approved ingredients with a structure",
+    "source": "DrugCentral (drugcentral.org)",
+    "downloaded": "2026-12-25",
+    "approval_file": "https://drugcentral.org/static/FDA_Approved.csv",
+    "structure_file": "https://unmtid-dbs.net/download/DrugCentral/2027/structures.molV2.sdf.gz",
+    "citation": "Avram et al., Nucleic Acids Res 2026, doi:10.1093/nar/gkag1171",
+    "license": "CC BY-SA 4.0",
+    "total": 1876
+  },
+  "overall": {
+    "with_any_alert": 394,
+    "with_none": 1482
+  },
+  "alerts": {
+    "quinone": {
+      "drug_count": 12,
+      "drug_percent": 0.64,
+      "examples": [
+        {
+          "name": "doxorubicin",
+          "drugcentral_name": "doxorubicin",
+          "drugcentral_id": 960,
+          "query": "doxorubicin"
+        },
+        {
+          "name": "atovaquone",
+          "drugcentral_name": "atovaquone",
+          "drugcentral_id": 258,
+          "query": "atovaquone"
+        },
+        {
+          "name": "mitomycin",
+          "drugcentral_name": "mitomycin",
+          "drugcentral_id": 1819,
+          "query": "mitomycin"
+        },
+        {
+          "name": "ubidecarenone",
+          "drugcentral_name": "ubidecarenone",
+          "drugcentral_id": 4607,
+          "query": "ubidecarenone"
+        }
+      ]
+    },
+    "catechol": {
+      "drug_count": 25,
+      "drug_percent": 1.33,
+      "examples": [
+        {
+          "name": "levodopa",
+          "drugcentral_name": "levodopa",
+          "drugcentral_id": 1567,
+          "query": "levodopa"
+        },
+        {
+          "name": "carbidopa",
+          "drugcentral_name": "carbidopa",
+          "drugcentral_id": 496,
+          "query": "carbidopa"
+        },
+        {
+          "name": "epinephrine",
+          "drugcentral_name": "epinephrine",
+          "drugcentral_id": 1028,
+          "query": "epinephrine"
+        },
+        {
+          "name": "dobutamine",
+          "drugcentral_name": "dobutamine",
+          "drugcentral_id": 937,
+          "query": "dobutamine"
+        }
+      ]
+    },
+    "phenol-hydrazone": {
+      "drug_count": 2,
+      "drug_percent": 0.11,
+      "examples": [
+        {
+          "name": "rifampicin",
+          "drugcentral_name": "rifampicin",
+          "drugcentral_id": 2377,
+          "query": "rifampicin"
+        },
+        {
+          "name": "rifapentine",
+          "drugcentral_name": "rifapentine",
+          "drugcentral_id": 2378,
+          "query": "rifapentine"
+        }
+      ]
+    },
+    "nitro": {
+      "drug_count": 37,
+      "drug_percent": 1.97,
+      "examples": [
+        {
+          "name": "nitrofurantoin",
+          "drugcentral_name": "nitrofurantoin",
+          "drugcentral_id": 1949,
+          "query": "nitrofurantoin"
+        },
+        {
+          "name": "metronidazole",
+          "drugcentral_name": "metronidazole",
+          "drugcentral_id": 1790,
+          "query": "metronidazole"
+        },
+        {
+          "name": "chloramphenicol",
+          "drugcentral_name": "chloramphenicol",
+          "drugcentral_id": 589,
+          "query": "chloramphenicol"
+        },
+        {
+          "name": "nifedipine",
+          "drugcentral_name": "nifedipine",
+          "drugcentral_id": 1922,
+          "query": "nifedipine"
+        }
+      ]
+    },
+    "aniline": {
+      "drug_count": 56,
+      "drug_percent": 2.99,
+      "examples": [
+        {
+          "name": "sulfamethoxazole",
+          "drugcentral_name": "sulfamethoxazole",
+          "drugcentral_id": 2514,
+          "query": "sulfamethoxazole"
+        },
+        {
+          "name": "dapsone",
+          "drugcentral_name": "dapsone",
+          "drugcentral_id": 782,
+          "query": "dapsone"
+        },
+        {
+          "name": "benzocaine",
+          "drugcentral_name": "benzocaine",
+          "drugcentral_id": 323,
+          "query": "benzocaine"
+        },
+        {
+          "name": "metoclopramide",
+          "drugcentral_name": "metoclopramide",
+          "drugcentral_id": 1782,
+          "query": "metoclopramide"
+        }
+      ]
+    },
+    "alkyl-halide": {
+      "drug_count": 43,
+      "drug_percent": 2.29,
+      "examples": [
+        {
+          "name": "cyclophosphamide",
+          "drugcentral_name": "cyclophosphamide",
+          "drugcentral_id": 758,
+          "query": "cyclophosphamide"
+        },
+        {
+          "name": "chlorambucil",
+          "drugcentral_name": "chlorambucil",
+          "drugcentral_id": 588,
+          "query": "chlorambucil"
+        },
+        {
+          "name": "clindamycin",
+          "drugcentral_name": "clindamycin",
+          "drugcentral_id": 678,
+          "query": "clindamycin"
+        },
+        {
+          "name": "isoflurane",
+          "drugcentral_name": "isoflurane",
+          "drugcentral_id": 1493,
+          "query": "isoflurane"
+        }
+      ]
+    },
+    "azide": {
+      "drug_count": 1,
+      "drug_percent": 0.05,
+      "examples": [
+        {
+          "name": "zidovudine",
+          "drugcentral_name": "zidovudine",
+          "drugcentral_id": 2861,
+          "query": "zidovudine"
+        }
+      ]
+    },
+    "hydrazine": {
+      "drug_count": 4,
+      "drug_percent": 0.21,
+      "examples": [
+        {
+          "name": "isoniazid",
+          "drugcentral_name": "isoniazid",
+          "drugcentral_id": 1497,
+          "query": "isoniazid"
+        },
+        {
+          "name": "hydralazine",
+          "drugcentral_name": "hydralazine",
+          "drugcentral_id": 1384,
+          "query": "hydralazine"
+        },
+        {
+          "name": "phenelzine",
+          "drugcentral_name": "phenelzine",
+          "drugcentral_id": 2123,
+          "query": "phenelzine"
+        },
+        {
+          "name": "carbidopa",
+          "drugcentral_name": "carbidopa",
+          "drugcentral_id": 496,
+          "query": "carbidopa"
+        }
+      ]
+    },
+    "michael-acceptor": {
+      "drug_count": 43,
+      "drug_percent": 2.29,
+      "examples": [
+        {
+          "name": "ibrutinib",
+          "drugcentral_name": "ibrutinib",
+          "drugcentral_id": 4810,
+          "query": "ibrutinib"
+        },
+        {
+          "name": "osimertinib",
+          "drugcentral_name": "osimertinib",
+          "drugcentral_id": 5062,
+          "query": "osimertinib"
+        },
+        {
+          "name": "sotorasib",
+          "drugcentral_name": "sotorasib",
+          "drugcentral_id": 5461,
+          "query": "sotorasib"
+        },
+        {
+          "name": "dimethyl fumarate",
+          "drugcentral_name": "dimethyl fumarate",
+          "drugcentral_id": 4757,
+          "query": "dimethyl fumarate"
+        }
+      ]
+    },
+    "coumarin": {
+      "drug_count": 6,
+      "drug_percent": 0.32,
+      "examples": [
+        {
+          "name": "warfarin",
+          "drugcentral_name": "warfarin",
+          "drugcentral_id": 2847,
+          "query": "warfarin"
+        },
+        {
+          "name": "phenprocoumon",
+          "drugcentral_name": "phenprocoumon",
+          "drugcentral_id": 2138,
+          "query": "phenprocoumon"
+        },
+        {
+          "name": "novobiocin",
+          "drugcentral_name": "novobiocin",
+          "drugcentral_id": 1974,
+          "query": "novobiocin"
+        },
+        {
+          "name": "methoxsalen",
+          "drugcentral_name": "methoxsalen",
+          "drugcentral_id": 30,
+          "query": "methoxsalen"
+        }
+      ]
+    },
+    "hydantoin": {
+      "drug_count": 8,
+      "drug_percent": 0.43,
+      "examples": [
+        {
+          "name": "phenytoin",
+          "drugcentral_name": "phenytoin",
+          "drugcentral_id": 2152,
+          "query": "phenytoin"
+        },
+        {
+          "name": "nitrofurantoin",
+          "drugcentral_name": "nitrofurantoin",
+          "drugcentral_id": 1949,
+          "query": "nitrofurantoin"
+        },
+        {
+          "name": "dantrolene",
+          "drugcentral_name": "dantrolene",
+          "drugcentral_id": 780,
+          "query": "dantrolene"
+        },
+        {
+          "name": "allantoin",
+          "drugcentral_name": "allantoin",
+          "drugcentral_id": 4268,
+          "query": "allantoin"
+        }
+      ]
+    },
+    "phenol-ester": {
+      "drug_count": 16,
+      "drug_percent": 0.85,
+      "examples": [
+        {
+          "name": "aspirin",
+          "drugcentral_name": "acetylsalicylic acid",
+          "drugcentral_id": 74,
+          "query": "aspirin"
+        },
+        {
+          "name": "salsalate",
+          "drugcentral_name": "salsalate",
+          "drugcentral_id": 2420,
+          "query": "salsalate"
+        },
+        {
+          "name": "bisacodyl",
+          "drugcentral_name": "bisacodyl",
+          "drugcentral_id": 375,
+          "query": "bisacodyl"
+        },
+        {
+          "name": "alpha-tocopherol acetate",
+          "drugcentral_name": "alpha-tocopherol acetate",
+          "drugcentral_id": 4195,
+          "query": "alpha-tocopherol acetate"
+        }
+      ]
+    },
+    "dicarbonyl": {
+      "drug_count": 30,
+      "drug_percent": 1.6,
+      "examples": [
+        {
+          "name": "cabozantinib",
+          "drugcentral_name": "cabozantinib",
+          "drugcentral_id": 4715,
+          "query": "cabozantinib"
+        },
+        {
+          "name": "avobenzone",
+          "drugcentral_name": "avobenzone",
+          "drugcentral_id": 4242,
+          "query": "avobenzone"
+        },
+        {
+          "name": "pentobarbital",
+          "drugcentral_name": "pentobarbital",
+          "drugcentral_id": 2095,
+          "query": "pentobarbital"
+        },
+        {
+          "name": "nitisinone",
+          "drugcentral_name": "nitisinone",
+          "drugcentral_id": 1944,
+          "query": "nitisinone"
+        }
+      ]
+    },
+    "disulfide": {
+      "drug_count": 24,
+      "drug_percent": 1.28,
+      "examples": [
+        {
+          "name": "disulfiram",
+          "drugcentral_name": "disulfiram",
+          "drugcentral_id": 928,
+          "query": "disulfiram"
+        },
+        {
+          "name": "oxytocin",
+          "drugcentral_name": "oxytocin",
+          "drugcentral_id": 2042,
+          "query": "oxytocin"
+        },
+        {
+          "name": "desmopressin",
+          "drugcentral_name": "desmopressin",
+          "drugcentral_id": 817,
+          "query": "desmopressin"
+        },
+        {
+          "name": "octreotide",
+          "drugcentral_name": "octreotide",
+          "drugcentral_id": 1980,
+          "query": "octreotide"
+        }
+      ]
+    },
+    "sulfonic-acid": {
+      "drug_count": 23,
+      "drug_percent": 1.23,
+      "examples": [
+        {
+          "name": "taurine",
+          "drugcentral_name": "taurine",
+          "drugcentral_id": 4486,
+          "query": "taurine"
+        },
+        {
+          "name": "mesna",
+          "drugcentral_name": "mesna",
+          "drugcentral_id": 1711,
+          "query": "mesna"
+        },
+        {
+          "name": "acamprosate",
+          "drugcentral_name": "acamprosate",
+          "drugcentral_id": 38,
+          "query": "acamprosate"
+        },
+        {
+          "name": "docusate sodium",
+          "drugcentral_name": "docusate sodium",
+          "drugcentral_id": 941,
+          "query": "docusate sodium"
+        }
+      ]
+    },
+    "three-membered-ring": {
+      "drug_count": 13,
+      "drug_percent": 0.69,
+      "examples": [
+        {
+          "name": "fosfomycin",
+          "drugcentral_name": "fosfomycin",
+          "drugcentral_id": 1243,
+          "query": "fosfomycin"
+        },
+        {
+          "name": "eplerenone",
+          "drugcentral_name": "eplerenone",
+          "drugcentral_id": 1032,
+          "query": "eplerenone"
+        },
+        {
+          "name": "carfilzomib",
+          "drugcentral_name": "carfilzomib",
+          "drugcentral_id": 4483,
+          "query": "carfilzomib"
+        },
+        {
+          "name": "mitomycin",
+          "drugcentral_name": "mitomycin",
+          "drugcentral_id": 1819,
+          "query": "mitomycin"
+        }
+      ]
+    },
+    "azo-aryl": {
+      "drug_count": 7,
+      "drug_percent": 0.37,
+      "examples": [
+        {
+          "name": "sulfasalazine",
+          "drugcentral_name": "sulfasalazine",
+          "drugcentral_id": 2525,
+          "query": "sulfasalazine"
+        },
+        {
+          "name": "balsalazide",
+          "drugcentral_name": "balsalazide",
+          "drugcentral_id": 284,
+          "query": "balsalazide"
+        },
+        {
+          "name": "olsalazine",
+          "drugcentral_name": "olsalazine",
+          "drugcentral_id": 1988,
+          "query": "olsalazine"
+        },
+        {
+          "name": "phenazopyridine",
+          "drugcentral_name": "phenazopyridine",
+          "drugcentral_id": 2120,
+          "query": "phenazopyridine"
+        }
+      ]
+    },
+    "aldehyde": {
+      "drug_count": 5,
+      "drug_percent": 0.27,
+      "examples": [
+        {
+          "name": "pyridoxal phosphate",
+          "drugcentral_name": "pyridoxal phosphate",
+          "drugcentral_id": 3506,
+          "query": "pyridoxal phosphate"
+        },
+        {
+          "name": "streptomycin",
+          "drugcentral_name": "streptomycin",
+          "drugcentral_id": 2481,
+          "query": "streptomycin"
+        },
+        {
+          "name": "alcaftadine",
+          "drugcentral_name": "alcaftadine",
+          "drugcentral_id": 4165,
+          "query": "alcaftadine"
+        },
+        {
+          "name": "protocatechualdehyde",
+          "drugcentral_name": "protocatechualdehyde",
+          "drugcentral_id": 4612,
+          "query": "protocatechualdehyde"
+        }
+      ]
+    },
+    "beta-lactam": {
+      "drug_count": 64,
+      "drug_percent": 3.41,
+      "examples": [
+        {
+          "name": "amoxicillin",
+          "drugcentral_name": "amoxicillin",
+          "drugcentral_id": 192,
+          "query": "amoxicillin"
+        },
+        {
+          "name": "cefalexin",
+          "drugcentral_name": "cefalexin",
+          "drugcentral_id": 571,
+          "query": "cefalexin"
+        },
+        {
+          "name": "meropenem",
+          "drugcentral_name": "meropenem",
+          "drugcentral_id": 1709,
+          "query": "meropenem"
+        },
+        {
+          "name": "ezetimibe",
+          "drugcentral_name": "ezetimibe",
+          "drugcentral_id": 1125,
+          "query": "ezetimibe"
+        }
+      ]
+    },
+    "peroxide": {
+      "drug_count": 3,
+      "drug_percent": 0.16,
+      "examples": [
+        {
+          "name": "artemether",
+          "drugcentral_name": "artemether",
+          "drugcentral_id": 245,
+          "query": "artemether"
+        },
+        {
+          "name": "artesunate",
+          "drugcentral_name": "artesunate",
+          "drugcentral_id": 247,
+          "query": "artesunate"
+        },
+        {
+          "name": "benzoyl peroxide",
+          "drugcentral_name": "benzoyl peroxide",
+          "drugcentral_id": 328,
+          "query": "benzoyl peroxide"
+        }
+      ]
+    },
+    "boron": {
+      "drug_count": 5,
+      "drug_percent": 0.27,
+      "examples": [
+        {
+          "name": "bortezomib",
+          "drugcentral_name": "bortezomib",
+          "drugcentral_id": 391,
+          "query": "bortezomib"
+        },
+        {
+          "name": "crisaborole",
+          "drugcentral_name": "crisaborole",
+          "drugcentral_id": 5201,
+          "query": "crisaborole"
+        },
+        {
+          "name": "ixazomib",
+          "drugcentral_name": "ixazomib",
+          "drugcentral_id": 5067,
+          "query": "ixazomib"
+        },
+        {
+          "name": "vaborbactam",
+          "drugcentral_name": "vaborbactam",
+          "drugcentral_id": 5253,
+          "query": "vaborbactam"
+        }
+      ]
+    },
+    "beta-lactone": {
+      "drug_count": 2,
+      "drug_percent": 0.11,
+      "examples": [
+        {
+          "name": "orlistat",
+          "drugcentral_name": "orlistat",
+          "drugcentral_id": 1996,
+          "query": "orlistat"
+        },
+        {
+          "name": "propiolactone",
+          "drugcentral_name": "propiolactone",
+          "drugcentral_id": 3495,
+          "query": "propiolactone"
+        }
+      ]
+    },
+    "crown-ether": {
+      "drug_count": 3,
+      "drug_percent": 0.16,
+      "examples": [
+        {
+          "name": "plerixafor",
+          "drugcentral_name": "plerixafor",
+          "drugcentral_id": 4410,
+          "query": "plerixafor"
+        },
+        {
+          "name": "copper dotatate Cu-64",
+          "drugcentral_name": "copper dotatate Cu-64",
+          "drugcentral_id": 5411,
+          "query": "copper dotatate Cu-64"
+        },
+        {
+          "name": "lutetium (177Lu) vipivotide tetraxetan",
+          "drugcentral_name": "lutetium (177Lu) vipivotide tetraxetan",
+          "drugcentral_id": 5509,
+          "query": "lutetium (177Lu) vipivotide tetraxetan"
+        }
+      ]
+    }
+  }
+}
